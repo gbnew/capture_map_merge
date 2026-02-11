@@ -386,7 +386,7 @@ class ScreenshotTool:
             for current_merge_count in range(1, max_merge_count + 1):
                 self.progress['value'] = current_merge_count
                 print(f"正在合成第{current_merge_count}张图片")
-                time.sleep(0.5)  # 模拟合成图片的耗时操作
+                #time.sleep(0.5)  # 模拟合成图片的耗时操作
                 #开始进行图片合并，图片横向纵向合并次数参照coord_x_repeat,coord_y_repeat，合成后的图片命名为merged_{timestamp}.png
                 try:
                     from PIL import Image
